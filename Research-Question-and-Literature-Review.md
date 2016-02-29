@@ -1,4 +1,4 @@
-## Research Question ## 
+## Research Question 
 
 Whole genome sequencing is carried out in 96 of lung cancer patients undergoing chemotherapy with gemcitabine and carboplatin with myelosuppression toxicity. The same patients cohort however large number (215) have been earlier whole exome sequenced using Nextera rapid capture kit. Present study aims at identifying biallelic variants on both platform in patient cohort and calibrate quality of these variants based on coverage depth and genotyping quality of variants in each platform.
 
